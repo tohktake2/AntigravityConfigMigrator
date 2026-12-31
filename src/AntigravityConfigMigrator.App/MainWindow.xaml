@@ -410,7 +410,7 @@
 
                                 <TextBlock Grid.Column="0" Text="パッケージ:" VerticalAlignment="Center" FontWeight="SemiBold" Margin="0,0,8,0" />
                                 <TextBox Grid.Column="1"
-                                         Text="{Binding ImportPackagePath}"
+                                         Text="{Binding ImportPackagePath, Mode=OneWay}"
                                          IsReadOnly="True"
                                          Background="#F8FAFC"
                                          BorderBrush="#CBD5E1"
@@ -595,7 +595,7 @@
                     <ProgressBar Grid.Column="1"
                                  Minimum="0"
                                  Maximum="100"
-                                 Value="{Binding ProgressValue}"
+                                 Value="{Binding ProgressValue, Mode=OneWay}"
                                  Height="10"
                                  VerticalAlignment="Center"
                                  Margin="8,0" />
