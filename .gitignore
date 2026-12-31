@@ -1,0 +1,14 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+TestResults/
+
+# 発行物・一時ログ
+publish/
+logs/
+*.log
+*.zip
